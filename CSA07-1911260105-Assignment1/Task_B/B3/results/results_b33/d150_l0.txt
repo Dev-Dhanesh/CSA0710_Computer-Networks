@@ -1,0 +1,136 @@
+### delay=150ms loss=0%
+qdisc netem 8001: root refcnt 13 limit 100000 delay 150ms seed 7053866658191344144
+PING 10.99.0.2 (10.99.0.2) 56(84) bytes of data.
+64 bytes from 10.99.0.2: icmp_seq=1 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=2 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=3 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=4 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=5 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=6 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=7 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=8 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=9 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=10 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=11 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=12 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=13 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=14 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=15 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=16 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=17 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=18 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=19 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=20 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=21 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=22 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=23 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=24 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=25 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=26 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=27 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=28 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=29 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=30 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=31 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=32 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=33 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=34 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=35 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=36 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=37 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=38 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=39 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=40 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=41 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=42 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=43 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=44 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=45 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=46 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=47 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=48 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=49 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=50 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=51 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=52 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=53 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=54 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=55 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=56 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=57 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=58 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=59 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=60 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=61 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=62 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=63 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=64 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=65 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=66 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=67 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=68 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=69 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=70 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=71 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=72 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=73 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=74 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=75 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=76 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=77 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=78 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=79 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=80 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=81 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=82 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=83 ttl=64 time=153 ms
+64 bytes from 10.99.0.2: icmp_seq=84 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=85 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=86 ttl=64 time=151 ms
+64 bytes from 10.99.0.2: icmp_seq=87 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=88 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=89 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=90 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=91 ttl=64 time=151 ms
+64 bytes from 10.99.0.2: icmp_seq=92 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=93 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=94 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=95 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=96 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=97 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=98 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=99 ttl=64 time=150 ms
+64 bytes from 10.99.0.2: icmp_seq=100 ttl=64 time=150 ms
+
+--- 10.99.0.2 ping statistics ---
+100 packets transmitted, 100 received, 0% packet loss, time 19864ms
+rtt min/avg/max/mdev = 150.165/150.318/152.900/0.271 ms
+Connecting to host 10.99.0.2, port 5201
+[  5] local 10.99.0.1 port 39634 connected to 10.99.0.2 port 5201
+[ ID] Interval           Transfer     Bitrate         Retr  Cwnd
+[  5]   0.00-1.00   sec  1.88 MBytes  15.7 Mbits/sec    0    296 KBytes       
+[  5]   1.00-2.00   sec  9.12 MBytes  76.5 Mbits/sec    0   4.97 MBytes       
+[  5]   2.00-3.00   sec  12.0 MBytes   101 Mbits/sec  3286   2.48 MBytes       
+[  5]   3.00-4.00   sec  10.6 MBytes  89.1 Mbits/sec  487   1.82 MBytes       
+[  5]   4.00-5.00   sec  13.1 MBytes   110 Mbits/sec    0   1.92 MBytes       
+[  5]   5.00-6.00   sec  11.0 MBytes  92.3 Mbits/sec    0   1.99 MBytes       
+[  5]   6.00-7.00   sec  13.4 MBytes   112 Mbits/sec    0   2.04 MBytes       
+[  5]   7.00-8.00   sec  15.1 MBytes   127 Mbits/sec    0   2.08 MBytes       
+[  5]   8.00-9.00   sec  12.5 MBytes   105 Mbits/sec    0   2.09 MBytes       
+[  5]   9.00-10.00  sec  14.0 MBytes   117 Mbits/sec    0   2.11 MBytes       
+[  5]  10.00-11.00  sec  14.0 MBytes   117 Mbits/sec    0   2.11 MBytes       
+[  5]  11.00-12.00  sec  14.1 MBytes   118 Mbits/sec    0   2.11 MBytes       
+[  5]  12.00-13.00  sec  15.4 MBytes   129 Mbits/sec    0   2.11 MBytes       
+[  5]  13.00-14.00  sec  12.8 MBytes   107 Mbits/sec    0   2.11 MBytes       
+[  5]  14.00-15.00  sec  14.2 MBytes   120 Mbits/sec    0   2.12 MBytes       
+[  5]  15.00-16.00  sec  14.2 MBytes   120 Mbits/sec    0   2.14 MBytes       
+[  5]  16.00-17.00  sec  14.2 MBytes   120 Mbits/sec    0   2.18 MBytes       
+[  5]  17.00-18.00  sec  14.5 MBytes   122 Mbits/sec    0   2.23 MBytes       
+[  5]  18.00-19.00  sec  15.4 MBytes   129 Mbits/sec    0   2.30 MBytes       
+[  5]  19.00-20.00  sec  15.4 MBytes   129 Mbits/sec    0   2.39 MBytes       
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Retr
+[  5]   0.00-20.00  sec   257 MBytes   108 Mbits/sec  3773            sender
+[  5]   0.00-20.15  sec   256 MBytes   106 Mbits/sec                  receiver
+
+iperf Done.

@@ -1,0 +1,100 @@
+=== CSA0710 B4.2 WSL2 Real Kernel Validation: Connectivity & ARP ===
+2026-12-31T02:10:39+00:00
+
+>>> [CONN-1] ip netns exec hos-pc ping -c 5 -W 1 192.168.99.10 (Inter-VLAN 50->99 (hostel to server))
+PING 192.168.99.10 (192.168.99.10) 56(84) bytes of data.
+64 bytes from 192.168.99.10: icmp_seq=1 ttl=63 time=0.138 ms
+64 bytes from 192.168.99.10: icmp_seq=2 ttl=63 time=0.238 ms
+64 bytes from 192.168.99.10: icmp_seq=3 ttl=63 time=0.129 ms
+64 bytes from 192.168.99.10: icmp_seq=4 ttl=63 time=0.257 ms
+64 bytes from 192.168.99.10: icmp_seq=5 ttl=63 time=0.225 ms
+
+--- 192.168.99.10 ping statistics ---
+5 packets transmitted, 5 received, 0% packet loss, time 4082ms
+rtt min/avg/max/mdev = 0.129/0.197/0.257/0.053 ms
+
+>>> [CONN-2] ip netns exec adm-pc ping -c 5 -W 1 192.168.99.10 (Inter-VLAN 10->99 (admin to server))
+PING 192.168.99.10 (192.168.99.10) 56(84) bytes of data.
+64 bytes from 192.168.99.10: icmp_seq=1 ttl=63 time=0.130 ms
+64 bytes from 192.168.99.10: icmp_seq=2 ttl=63 time=0.184 ms
+64 bytes from 192.168.99.10: icmp_seq=3 ttl=63 time=0.221 ms
+64 bytes from 192.168.99.10: icmp_seq=4 ttl=63 time=0.204 ms
+64 bytes from 192.168.99.10: icmp_seq=5 ttl=63 time=0.105 ms
+
+--- 192.168.99.10 ping statistics ---
+5 packets transmitted, 5 received, 0% packet loss, time 4075ms
+rtt min/avg/max/mdev = 0.105/0.168/0.221/0.044 ms
+
+>>> [CONN-3] ip netns exec lib-pc ping -c 5 -W 1 192.168.99.10 (Inter-VLAN 30->99 (library to server))
+PING 192.168.99.10 (192.168.99.10) 56(84) bytes of data.
+64 bytes from 192.168.99.10: icmp_seq=1 ttl=63 time=0.111 ms
+64 bytes from 192.168.99.10: icmp_seq=2 ttl=63 time=0.169 ms
+64 bytes from 192.168.99.10: icmp_seq=3 ttl=63 time=0.103 ms
+64 bytes from 192.168.99.10: icmp_seq=4 ttl=63 time=0.159 ms
+64 bytes from 192.168.99.10: icmp_seq=5 ttl=63 time=0.292 ms
+
+--- 192.168.99.10 ping statistics ---
+5 packets transmitted, 5 received, 0% packet loss, time 4094ms
+rtt min/avg/max/mdev = 0.103/0.166/0.292/0.067 ms
+
+>>> [CONN-4] ip netns exec dlc-pc ping -c 5 -W 1 192.168.99.10 (Inter-VLAN 40->99 (DLC to server))
+PING 192.168.99.10 (192.168.99.10) 56(84) bytes of data.
+64 bytes from 192.168.99.10: icmp_seq=1 ttl=63 time=0.217 ms
+64 bytes from 192.168.99.10: icmp_seq=2 ttl=63 time=0.188 ms
+64 bytes from 192.168.99.10: icmp_seq=3 ttl=63 time=0.308 ms
+64 bytes from 192.168.99.10: icmp_seq=4 ttl=63 time=0.229 ms
+64 bytes from 192.168.99.10: icmp_seq=5 ttl=63 time=0.853 ms
+
+--- 192.168.99.10 ping statistics ---
+5 packets transmitted, 5 received, 0% packet loss, time 4082ms
+rtt min/avg/max/mdev = 0.188/0.359/0.853/0.250 ms
+
+>>> [ADDR-1] ip netns exec lab-pc1 ping -c 5 -W 1 192.168.20.1 (Lab PC1 to VLAN 20 default gateway)
+PING 192.168.20.1 (192.168.20.1) 56(84) bytes of data.
+64 bytes from 192.168.20.1: icmp_seq=1 ttl=64 time=0.167 ms
+64 bytes from 192.168.20.1: icmp_seq=2 ttl=64 time=0.225 ms
+64 bytes from 192.168.20.1: icmp_seq=3 ttl=64 time=0.227 ms
+64 bytes from 192.168.20.1: icmp_seq=4 ttl=64 time=0.208 ms
+64 bytes from 192.168.20.1: icmp_seq=5 ttl=64 time=0.182 ms
+
+--- 192.168.20.1 ping statistics ---
+5 packets transmitted, 5 received, 0% packet loss, time 4090ms
+rtt min/avg/max/mdev = 0.167/0.201/0.227/0.023 ms
+
+>>> [CONN-5] ip netns exec lab-pc1 ping -c 5 -W 1 192.168.20.12 (Intra-VLAN 20 (lab-pc1 to lab-pc2))
+PING 192.168.20.12 (192.168.20.12) 56(84) bytes of data.
+64 bytes from 192.168.20.12: icmp_seq=1 ttl=64 time=0.694 ms
+64 bytes from 192.168.20.12: icmp_seq=2 ttl=64 time=0.141 ms
+64 bytes from 192.168.20.12: icmp_seq=3 ttl=64 time=0.089 ms
+64 bytes from 192.168.20.12: icmp_seq=4 ttl=64 time=0.321 ms
+64 bytes from 192.168.20.12: icmp_seq=5 ttl=64 time=0.846 ms
+
+--- 192.168.20.12 ping statistics ---
+5 packets transmitted, 5 received, 0% packet loss, time 4092ms
+rtt min/avg/max/mdev = 0.089/0.418/0.846/0.301 ms
+
+>>> [CONN-6] ip netns exec lab-pc1 ping -c 5 -W 1 192.168.99.10 (Inter-VLAN 20->99 (lab-pc1 to server))
+PING 192.168.99.10 (192.168.99.10) 56(84) bytes of data.
+64 bytes from 192.168.99.10: icmp_seq=1 ttl=63 time=1.10 ms
+64 bytes from 192.168.99.10: icmp_seq=2 ttl=63 time=0.300 ms
+64 bytes from 192.168.99.10: icmp_seq=3 ttl=63 time=0.277 ms
+64 bytes from 192.168.99.10: icmp_seq=4 ttl=63 time=0.258 ms
+64 bytes from 192.168.99.10: icmp_seq=5 ttl=63 time=0.117 ms
+
+--- 192.168.99.10 ping statistics ---
+5 packets transmitted, 5 received, 0% packet loss, time 4080ms
+rtt min/avg/max/mdev = 0.117/0.410/1.098/0.349 ms
+
+--- Real ARP Neighbour Tables (ip neigh show) ---
+[lab-pc1]
+192.168.20.12 dev eth0 lladdr 66:20:81:c7:95:a9 REACHABLE 
+192.168.20.1 dev eth0 lladdr ca:1d:18:93:7e:77 REACHABLE 
+[hos-pc]
+192.168.50.1 dev eth0 lladdr ca:1d:18:93:7e:77 STALE 
+[campus-r1]
+192.168.99.10 dev r1-tr.99 lladdr ee:e1:95:43:1b:ec DELAY 
+192.168.30.11 dev r1-tr.30 lladdr 86:93:78:8a:b3:4d REACHABLE 
+192.168.50.11 dev r1-tr.50 lladdr 3e:a4:42:cd:cf:ac REACHABLE 
+192.168.40.11 dev r1-tr.40 lladdr 16:aa:4b:b4:b6:b9 REACHABLE 
+192.168.20.11 dev r1-tr.20 lladdr 72:72:f9:9d:9d:07 REACHABLE 
+192.168.10.11 dev r1-tr.10 lladdr fe:a4:28:be:02:8d REACHABLE 

@@ -1,0 +1,128 @@
+﻿
+31 December 2026 06:57:22
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : LAPTOP-OBVGDFCJ
+   Primary Dns Suffix  . . . . . . . : 
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Wireless LAN adapter Wi-Fi 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Realtek 8852BE-VT Wireless LAN WiFi 6 PCI-E NIC #2
+   Physical Address. . . . . . . . . : FE-3D-C6-B8-B9-4C
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi 5:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Realtek 8852BE-VT Wireless LAN WiFi 6 PCI-E NIC #5
+   Physical Address. . . . . . . . . : FA-3D-C6-B8-B9-4C
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Realtek 8852BE-VT Wireless LAN WiFi 6 PCI-E NIC
+   Physical Address. . . . . . . . . : F8-3D-C6-B8-B9-4C
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   IPv6 Address. . . . . . . . . . . : 2409:40f4:4468:18bb:7f84:7308:b9fd:5025(Preferred) 
+   Temporary IPv6 Address. . . . . . : 2409:40f4:4468:18bb:1102:a5e2:5379:a860(Preferred) 
+   Link-local IPv6 Address . . . . . : fe80::2e2e:c30:544a:5933%12(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 10.152.249.184(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : 31 December 2026 06:32:04
+   Lease Expires . . . . . . . . . . : 31 December 2026 07:31:59
+   Default Gateway . . . . . . . . . : fe80::fc25:eaff:feb3:f33d%12
+                                       10.152.249.166
+   DHCP Server . . . . . . . . . . . : 10.152.249.166
+   DHCPv6 IAID . . . . . . . . . . . : 150486470
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2F-E2-1A-A4-60-6D-3C-F7-02-50
+   DNS Servers . . . . . . . . . . . : 10.152.249.166
+                                       2409:40f4:4468:18bb::c2
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Ethernet adapter vEthernet (WSL (Hyper-V firewall)):
+
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Hyper-V Virtual Ethernet Adapter
+   Physical Address. . . . . . . . . : 00-15-5D-4C-2E-CF
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::5295:9c9e:b8e0:1e0b%42(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 172.28.240.1(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Default Gateway . . . . . . . . . : 
+   DHCPv6 IAID . . . . . . . . . . . : 704648541
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2F-E2-1A-A4-60-6D-3C-F7-02-50
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+
+
+
+Name                 : vEthernet (WSL (Hyper-V firewall))
+InterfaceDescription : Hyper-V Virtual Ethernet Adapter
+Status               : Up
+LinkSpeed            : 10 Gbps
+FullDuplex           : 
+MacAddress           : 00-15-5D-4C-2E-CF
+
+Name                 : Wi-Fi 4
+InterfaceDescription : Realtek 8852BE-VT Wireless LAN WiFi 6 PCI-E NIC
+Status               : Not Present
+LinkSpeed            : 0 bps
+FullDuplex           : 
+MacAddress           : 
+
+Name                 : Wi-Fi 3
+InterfaceDescription : Realtek 8852BE-VT Wireless LAN WiFi 6 PCI-E NIC
+Status               : Not Present
+LinkSpeed            : 0 bps
+FullDuplex           : 
+MacAddress           : 
+
+Name                 : Wi-Fi
+InterfaceDescription : Realtek 8852BE-VT Wireless LAN WiFi 6 PCI-E NIC
+Status               : Up
+LinkSpeed            : 433.3 Mbps
+FullDuplex           : False
+MacAddress           : F8-3D-C6-B8-B9-4C
+
+
+
+
+There is 1 interface on the system: 
+
+    Name                   : Wi-Fi
+    Description            : Realtek 8852BE-VT Wireless LAN WiFi 6 PCI-E NIC
+    GUID                   : 90fcb4df-c946-4896-a89a-035df388e7f1
+    Physical address       : f8:3d:c6:b8:b9:4c
+    Interface type         : Primary
+    State                  : connected
+    SSID                   : Dhanesh's Droid
+    AP BSSID               : fe:25:ea:b3:f3:3d
+    Band                   : 5 GHz
+    Channel                : 149
+    Connected Akm-cipher   : [ akm = 00-0f-ac:02, cipher =  00-0f-ac:04 ]
+    Network type           : Infrastructure
+    Radio type             : 802.11ac
+    Authentication         : WPA2-Personal
+    Cipher                 : CCMP
+    Connection mode        : Profile
+    Receive rate (Mbps)    : 433.3
+    Transmit rate (Mbps)   : 433.3
+    Signal                 : 100% 
+    Rssi                   : -40
+    Profile                : Dhanesh's Droid 
+    QoS MSCS Configured         : 0
+    QoS Map Configured          : 0
+    QoS Map Allowed by Policy   : 0
+

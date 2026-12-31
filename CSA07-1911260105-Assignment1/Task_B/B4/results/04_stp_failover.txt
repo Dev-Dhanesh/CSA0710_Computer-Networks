@@ -1,0 +1,101 @@
+=== CSA0710 B4.2 WSL2 Real Kernel Validation: STP Link Failover ===
+2026-12-31T02:11:29+00:00
+Before shutdown:
+  eng-sw e-c1: forwarding(3)
+  eng-sw e-c2: blocking(4)
+
+Shutting down primary Engineering link (core-sw c-eng1) at epoch 1798683094.782
+  +1s: eng-sw e-c2 = listening(1)
+  +2s: eng-sw e-c2 = listening(1)
+  +3s: eng-sw e-c2 = listening(1)
+  +4s: eng-sw e-c2 = listening(1)
+  +5s: eng-sw e-c2 = listening(1)
+  +6s: eng-sw e-c2 = listening(1)
+  +7s: eng-sw e-c2 = listening(1)
+  +8s: eng-sw e-c2 = listening(1)
+  +9s: eng-sw e-c2 = listening(1)
+  +10s: eng-sw e-c2 = listening(1)
+  +11s: eng-sw e-c2 = listening(1)
+  +12s: eng-sw e-c2 = listening(1)
+  +13s: eng-sw e-c2 = listening(1)
+  +14s: eng-sw e-c2 = listening(1)
+  +15s: eng-sw e-c2 = learning(2)
+  +16s: eng-sw e-c2 = learning(2)
+  +17s: eng-sw e-c2 = learning(2)
+  +18s: eng-sw e-c2 = learning(2)
+  +19s: eng-sw e-c2 = learning(2)
+  +20s: eng-sw e-c2 = learning(2)
+  +21s: eng-sw e-c2 = learning(2)
+  +22s: eng-sw e-c2 = learning(2)
+  +23s: eng-sw e-c2 = learning(2)
+  +24s: eng-sw e-c2 = learning(2)
+  +25s: eng-sw e-c2 = learning(2)
+  +26s: eng-sw e-c2 = learning(2)
+  +27s: eng-sw e-c2 = learning(2)
+  +28s: eng-sw e-c2 = learning(2)
+  +29s: eng-sw e-c2 = forwarding(3)
+
+--- Continuous Ping Output (lab-pc1 -> server 192.168.99.10) ---
+PING 192.168.99.10 (192.168.99.10) 56(84) bytes of data.
+[1798683089.779372] 64 bytes from 192.168.99.10: icmp_seq=1 ttl=63 time=0.337 ms
+[1798683090.785413] 64 bytes from 192.168.99.10: icmp_seq=2 ttl=63 time=0.221 ms
+[1798683091.809247] 64 bytes from 192.168.99.10: icmp_seq=3 ttl=63 time=0.109 ms
+[1798683092.833356] 64 bytes from 192.168.99.10: icmp_seq=4 ttl=63 time=0.168 ms
+[1798683093.857672] 64 bytes from 192.168.99.10: icmp_seq=5 ttl=63 time=0.375 ms
+[1798683117.409491] From 192.168.20.11 icmp_seq=25 Destination Host Unreachable
+[1798683120.482208] From 192.168.20.11 icmp_seq=29 Destination Host Unreachable
+[1798683123.553331] From 192.168.20.11 icmp_seq=32 Destination Host Unreachable
+[1798683123.553361] From 192.168.20.11 icmp_seq=33 Destination Host Unreachable
+[1798683125.602148] 64 bytes from 192.168.99.10: icmp_seq=34 ttl=63 time=2049 ms
+[1798683125.602193] 64 bytes from 192.168.99.10: icmp_seq=35 ttl=63 time=1025 ms
+[1798683125.602198] 64 bytes from 192.168.99.10: icmp_seq=36 ttl=63 time=0.628 ms
+[1798683126.625909] 64 bytes from 192.168.99.10: icmp_seq=37 ttl=63 time=0.453 ms
+[1798683127.649553] 64 bytes from 192.168.99.10: icmp_seq=38 ttl=63 time=0.206 ms
+[1798683128.673662] 64 bytes from 192.168.99.10: icmp_seq=39 ttl=63 time=0.268 ms
+[1798683129.697393] 64 bytes from 192.168.99.10: icmp_seq=40 ttl=63 time=0.213 ms
+[1798683130.721293] 64 bytes from 192.168.99.10: icmp_seq=41 ttl=63 time=0.121 ms
+[1798683131.745319] 64 bytes from 192.168.99.10: icmp_seq=42 ttl=63 time=0.126 ms
+[1798683132.769937] 64 bytes from 192.168.99.10: icmp_seq=43 ttl=63 time=0.405 ms
+[1798683133.793880] 64 bytes from 192.168.99.10: icmp_seq=44 ttl=63 time=0.252 ms
+[1798683134.817923] 64 bytes from 192.168.99.10: icmp_seq=45 ttl=63 time=0.576 ms
+[1798683135.841557] 64 bytes from 192.168.99.10: icmp_seq=46 ttl=63 time=0.288 ms
+[1798683136.865375] 64 bytes from 192.168.99.10: icmp_seq=47 ttl=63 time=0.131 ms
+[1798683137.889564] 64 bytes from 192.168.99.10: icmp_seq=48 ttl=63 time=0.241 ms
+[1798683138.913583] 64 bytes from 192.168.99.10: icmp_seq=49 ttl=63 time=0.266 ms
+[1798683139.937825] 64 bytes from 192.168.99.10: icmp_seq=50 ttl=63 time=0.323 ms
+[1798683140.961734] 64 bytes from 192.168.99.10: icmp_seq=51 ttl=63 time=0.296 ms
+[1798683141.986167] 64 bytes from 192.168.99.10: icmp_seq=52 ttl=63 time=0.588 ms
+[1798683143.009705] 64 bytes from 192.168.99.10: icmp_seq=53 ttl=63 time=0.358 ms
+[1798683144.033453] 64 bytes from 192.168.99.10: icmp_seq=54 ttl=63 time=0.199 ms
+[1798683145.057621] 64 bytes from 192.168.99.10: icmp_seq=55 ttl=63 time=0.269 ms
+[1798683146.081579] 64 bytes from 192.168.99.10: icmp_seq=56 ttl=63 time=0.282 ms
+[1798683147.105431] 64 bytes from 192.168.99.10: icmp_seq=57 ttl=63 time=0.242 ms
+[1798683148.129543] 64 bytes from 192.168.99.10: icmp_seq=58 ttl=63 time=0.246 ms
+[1798683149.153789] 64 bytes from 192.168.99.10: icmp_seq=59 ttl=63 time=0.275 ms
+[1798683150.177527] 64 bytes from 192.168.99.10: icmp_seq=60 ttl=63 time=0.242 ms
+[1798683151.201286] 64 bytes from 192.168.99.10: icmp_seq=61 ttl=63 time=0.130 ms
+[1798683152.225524] 64 bytes from 192.168.99.10: icmp_seq=62 ttl=63 time=0.192 ms
+[1798683153.249498] 64 bytes from 192.168.99.10: icmp_seq=63 ttl=63 time=0.223 ms
+[1798683154.273526] 64 bytes from 192.168.99.10: icmp_seq=64 ttl=63 time=0.230 ms
+[1798683155.297676] 64 bytes from 192.168.99.10: icmp_seq=65 ttl=63 time=0.248 ms
+[1798683156.321542] 64 bytes from 192.168.99.10: icmp_seq=66 ttl=63 time=0.249 ms
+[1798683157.345551] 64 bytes from 192.168.99.10: icmp_seq=67 ttl=63 time=0.251 ms
+[1798683158.369558] 64 bytes from 192.168.99.10: icmp_seq=68 ttl=63 time=0.249 ms
+[1798683159.393550] 64 bytes from 192.168.99.10: icmp_seq=69 ttl=63 time=0.229 ms
+[1798683160.417272] 64 bytes from 192.168.99.10: icmp_seq=70 ttl=63 time=0.129 ms
+[1798683161.441421] 64 bytes from 192.168.99.10: icmp_seq=71 ttl=63 time=0.235 ms
+[1798683162.465314] 64 bytes from 192.168.99.10: icmp_seq=72 ttl=63 time=0.108 ms
+[1798683163.489576] 64 bytes from 192.168.99.10: icmp_seq=73 ttl=63 time=0.215 ms
+[1798683164.513321] 64 bytes from 192.168.99.10: icmp_seq=74 ttl=63 time=0.121 ms
+[1798683165.537964] 64 bytes from 192.168.99.10: icmp_seq=75 ttl=63 time=0.592 ms
+[1798683166.561284] 64 bytes from 192.168.99.10: icmp_seq=76 ttl=63 time=0.112 ms
+[1798683167.585481] 64 bytes from 192.168.99.10: icmp_seq=77 ttl=63 time=0.214 ms
+[1798683168.609247] 64 bytes from 192.168.99.10: icmp_seq=78 ttl=63 time=0.121 ms
+[1798683169.633250] 64 bytes from 192.168.99.10: icmp_seq=79 ttl=63 time=0.122 ms
+[1798683170.657335] 64 bytes from 192.168.99.10: icmp_seq=80 ttl=63 time=0.139 ms
+
+--- 192.168.99.10 ping statistics ---
+80 packets transmitted, 52 received, +4 errors, 35% packet loss, time 80878ms
+rtt min/avg/max/mdev = 0.108/59.351/2048.763/312.074 ms, pipe 4
+
+Summary: lost=28 of 80 packets (35% loss); STP e-c2 forwarding time = 30.90s

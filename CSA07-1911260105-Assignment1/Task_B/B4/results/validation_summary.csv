@@ -1,0 +1,15 @@
+test_id,category,command_or_action,sent,received,loss_pct,rtt_avg_ms,notes
+CONN-1,connectivity,hos-pc -> 192.168.99.10,5,5,0,0.197,Inter-VLAN 50->99 (hostel to server)
+CONN-2,connectivity,adm-pc -> 192.168.99.10,5,5,0,0.168,Inter-VLAN 10->99 (admin to server)
+CONN-3,connectivity,lib-pc -> 192.168.99.10,5,5,0,0.166,Inter-VLAN 30->99 (library to server)
+CONN-4,connectivity,dlc-pc -> 192.168.99.10,5,5,0,0.359,Inter-VLAN 40->99 (DLC to server)
+ADDR-1,addressing,lab-pc1 -> 192.168.20.1,5,5,0,0.201,Lab PC1 to VLAN 20 default gateway
+CONN-5,connectivity,lab-pc1 -> 192.168.20.12,5,5,0,0.418,Intra-VLAN 20 (lab-pc1 to lab-pc2)
+CONN-6,connectivity,lab-pc1 -> 192.168.99.10,5,5,0,0.410,Inter-VLAN 20->99 (lab-pc1 to server)
+FLT-1a,fault_isolation,lab-pc1 -> 192.168.99.10,3,0,100,NA,LAB-PC1 cable down (expect fail)
+FLT-1b,fault_isolation,lab-pc2 -> 192.168.99.10,3,3,0,0.590,LAB-PC2 unaffected (expect pass)
+FLT-1c,fault_isolation,hos-pc -> 192.168.99.10,3,3,0,0.261,HOS-PC unaffected (expect pass)
+FLT-2a,fault_isolation,lab-pc1 -> 192.168.99.10,3,0,100,NA,LAB-SW down - LAB-PC1 (expect fail)
+FLT-2b,fault_isolation,lab-pc2 -> 192.168.99.10,3,0,100,NA,LAB-SW down - LAB-PC2 (expect fail)
+FLT-2c,fault_isolation,hos-pc -> 192.168.99.10,3,3,0,0.179,LAB-SW down - HOS-PC (expect pass)
+STP-1,failover,lab-pc1 -> 192.168.99.10 (c-eng1 down),80,52,35,59.351,IEEE 802.1D failover; lost=28; e-c2 forwarding=30.90s

@@ -1,0 +1,54 @@
+=== CSA0710 B4.2 WSL2 Real Kernel Validation: Addressing, VLANs & STP ===
+2026-12-31T02:10:39+00:00
+--- Kernel ---
+Linux 6.18.33.2-microsoft-standard-WSL2
+
+--- campus-r1 802.1Q Subinterfaces ---
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+r1-tr@if3        UP             fe80::c81d:18ff:fe93:7e77/64 
+r1-tr.10@r1-tr   UP             192.168.10.1/24 fe80::c81d:18ff:fe93:7e77/64 
+r1-tr.20@r1-tr   UP             192.168.20.1/24 fe80::c81d:18ff:fe93:7e77/64 
+r1-tr.30@r1-tr   UP             192.168.30.1/24 fe80::c81d:18ff:fe93:7e77/64 
+r1-tr.40@r1-tr   UP             192.168.40.1/24 fe80::c81d:18ff:fe93:7e77/64 
+r1-tr.50@r1-tr   UP             192.168.50.1/24 fe80::c81d:18ff:fe93:7e77/64 
+r1-tr.99@r1-tr   UP             192.168.99.1/24 fe80::c81d:18ff:fe93:7e77/64 
+
+--- campus-r1 Routing Table ---
+192.168.10.0/24 dev r1-tr.10 proto kernel scope link src 192.168.10.1 
+192.168.20.0/24 dev r1-tr.20 proto kernel scope link src 192.168.20.1 
+192.168.30.0/24 dev r1-tr.30 proto kernel scope link src 192.168.30.1 
+192.168.40.0/24 dev r1-tr.40 proto kernel scope link src 192.168.40.1 
+192.168.50.0/24 dev r1-tr.50 proto kernel scope link src 192.168.50.1 
+192.168.99.0/24 dev r1-tr.99 proto kernel scope link src 192.168.99.1 
+
+--- core-sw VLAN Table (bridge vlan show) ---
+port              vlan-id  
+br-core           1 PVID Egress Untagged
+c-r1              10
+                  20
+                  30
+                  40
+                  50
+                  99
+c-srv             99 PVID Egress Untagged
+c-adm             10 PVID Egress Untagged
+c-lib             30 PVID Egress Untagged
+c-dlc             40 PVID Egress Untagged
+c-hos             50 PVID Egress Untagged
+c-eng1            20 PVID Egress Untagged
+c-eng2            20 PVID Egress Untagged
+
+--- Initial STP Port States ---
+eng-sw e-c1 (primary, cost 4): forwarding(3)
+eng-sw e-c2 (backup, cost 19): blocking(4)
+core-sw c-eng1: forwarding(3)
+core-sw c-eng2: forwarding(3)
+
+--- Host Addresses & Default Routes ---
+[server] eth0@if4         UP             192.168.99.10/24 fe80::ece1:95ff:fe43:1bec/64  | default via 192.168.99.1 dev eth0 
+[adm-pc] eth0@if5         UP             192.168.10.11/24 fe80::fca4:28ff:febe:28d/64  | default via 192.168.10.1 dev eth0 
+[lab-pc1] eth0@if4         UP             192.168.20.11/24 fe80::7072:f9ff:fe9d:9d07/64  | default via 192.168.20.1 dev eth0 
+[lab-pc2] eth0@if5         UP             192.168.20.12/24 fe80::6420:81ff:fec7:95a9/64  | default via 192.168.20.1 dev eth0 
+[lib-pc] eth0@if6         UP             192.168.30.11/24 fe80::8493:78ff:fe8a:b34d/64  | default via 192.168.30.1 dev eth0 
+[dlc-pc] eth0@if7         UP             192.168.40.11/24 fe80::14aa:4bff:feb4:b6b9/64  | default via 192.168.40.1 dev eth0 
+[hos-pc] eth0@if8         UP             192.168.50.11/24 fe80::3ca4:42ff:fecd:cfac/64  | default via 192.168.50.1 dev eth0 

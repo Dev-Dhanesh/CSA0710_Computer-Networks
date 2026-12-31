@@ -1,0 +1,121 @@
+﻿
+=== Campus tree ===
+  Devices: 15   Links: 15
+    [0] ROUTER -- CORE (copper)
+    [1] CORE -- SERVER (copper)
+    [2] CORE -- ENG-SW (fibre primary)
+    [3] CORE -- ENG-SW (fibre backup)
+    [4] CORE -- ADMIN-SW (fibre)
+    [5] CORE -- LIB-SW (fibre)
+    [6] CORE -- DLC-SW (fibre)
+    [7] CORE -- HOST-SW (fibre)
+    [8] ENG-SW -- LAB-SW (copper)
+    [9] LAB-SW -- LAB-PC1 (copper)
+    [10] LAB-SW -- LAB-PC2 (copper)
+    [11] ADMIN-SW -- ADM-PC (copper)
+    [12] LIB-SW -- LIB-PC (copper)
+    [13] DLC-SW -- DLC-PC (copper)
+    [14] HOST-SW -- HOS-PC (copper)
+
+  Addressing (a /24 per block):
+    SERVER   192.168.99.10/24  gateway 192.168.99.1
+    ADM-PC   192.168.10.11/24  gateway 192.168.10.1
+    LAB-PC1  192.168.20.11/24  gateway 192.168.20.1
+    LAB-PC2  192.168.20.12/24  gateway 192.168.20.1
+    LIB-PC   192.168.30.11/24  gateway 192.168.30.1
+    DLC-PC   192.168.40.11/24  gateway 192.168.40.1
+    HOS-PC   192.168.50.11/24  gateway 192.168.50.1
+
+  Test: normal operation
+    LAB-PC1  -> SERVER   reachable
+    LAB-PC2  -> SERVER   reachable
+    HOS-PC   -> SERVER   reachable
+    LAB-PC1  -> LAB-PC2  reachable
+
+  Test: host cable LAB-PC1 fails
+    LAB-PC1  -> SERVER   UNREACHABLE
+    LAB-PC2  -> SERVER   reachable
+    HOS-PC   -> SERVER   reachable
+    LAB-PC1  -> LAB-PC2  UNREACHABLE
+
+  Test: lab switch fails
+    LAB-PC1  -> SERVER   UNREACHABLE
+    LAB-PC2  -> SERVER   UNREACHABLE
+    HOS-PC   -> SERVER   reachable
+    LAB-PC1  -> LAB-PC2  UNREACHABLE
+
+  Test: primary Engineering fibre fails
+    LAB-PC1  -> SERVER   reachable
+    LAB-PC2  -> SERVER   reachable
+    HOS-PC   -> SERVER   reachable
+    LAB-PC1  -> LAB-PC2  reachable
+
+  Test: both Engineering fibres fail
+    LAB-PC1  -> SERVER   UNREACHABLE
+    LAB-PC2  -> SERVER   UNREACHABLE
+    HOS-PC   -> SERVER   reachable
+    LAB-PC1  -> LAB-PC2  reachable
+
+  Test: core switch fails
+    LAB-PC1  -> SERVER   UNREACHABLE
+    LAB-PC2  -> SERVER   UNREACHABLE
+    HOS-PC   -> SERVER   UNREACHABLE
+    LAB-PC1  -> LAB-PC2  reachable
+
+=== Star ===
+  Devices: 5   Links: 4
+    [0] SWITCH -- PC1 (copper)
+    [1] SWITCH -- PC2 (copper)
+    [2] SWITCH -- PC3 (copper)
+    [3] SWITCH -- PC4 (copper)
+
+  Test: normal operation
+    PC1      -> PC3      reachable
+    PC2      -> PC4      reachable
+
+  Test: PC1 cable fails
+    PC1      -> PC3      UNREACHABLE
+    PC2      -> PC4      reachable
+
+  Test: central switch fails
+    PC1      -> PC3      UNREACHABLE
+    PC2      -> PC4      UNREACHABLE
+
+=== Bus (a real break also causes signal reflections) ===
+  Devices: 8   Links: 7
+    [0] TAP1 -- TAP2 (backbone)
+    [1] TAP2 -- TAP3 (backbone)
+    [2] TAP3 -- TAP4 (backbone)
+    [3] TAP1 -- PC1 (drop)
+    [4] TAP2 -- PC2 (drop)
+    [5] TAP3 -- PC3 (drop)
+    [6] TAP4 -- PC4 (drop)
+
+  Test: normal operation
+    PC1      -> PC3      reachable
+    PC2      -> PC4      reachable
+
+  Test: backbone breaks between TAP2 and TAP3
+    PC1      -> PC3      UNREACHABLE
+    PC2      -> PC4      UNREACHABLE
+
+=== Ring ===
+  Devices: 6   Links: 6
+    [0] SW1 -- SW2 (copper)
+    [1] SW2 -- SW3 (copper)
+    [2] SW3 -- SW1 (copper)
+    [3] SW1 -- PC1 (copper)
+    [4] SW2 -- PC2 (copper)
+    [5] SW3 -- PC3 (copper)
+
+  Test: normal operation
+    PC1      -> PC2      reachable
+    PC2      -> PC3      reachable
+
+  Test: one ring link fails
+    PC1      -> PC2      reachable
+    PC2      -> PC3      reachable
+
+  Test: two ring links fail
+    PC1      -> PC2      UNREACHABLE
+    PC2      -> PC3      UNREACHABLE

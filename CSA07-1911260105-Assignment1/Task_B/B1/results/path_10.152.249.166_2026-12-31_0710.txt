@@ -1,0 +1,47 @@
+﻿
+31 December 2026 07:10:08
+
+Pinging 10.152.249.166 with 32 bytes of data:
+Reply from 10.152.249.166: bytes=32 time=14ms TTL=64
+Reply from 10.152.249.166: bytes=32 time=10ms TTL=64
+Reply from 10.152.249.166: bytes=32 time=4ms TTL=64
+Reply from 10.152.249.166: bytes=32 time=3ms TTL=64
+Reply from 10.152.249.166: bytes=32 time=2ms TTL=64
+Reply from 10.152.249.166: bytes=32 time=3ms TTL=64
+Reply from 10.152.249.166: bytes=32 time=1ms TTL=64
+Reply from 10.152.249.166: bytes=32 time=2ms TTL=64
+Reply from 10.152.249.166: bytes=32 time=2ms TTL=64
+Reply from 10.152.249.166: bytes=32 time=2ms TTL=64
+Reply from 10.152.249.166: bytes=32 time=4ms TTL=64
+Reply from 10.152.249.166: bytes=32 time=9ms TTL=64
+Reply from 10.152.249.166: bytes=32 time=53ms TTL=64
+Reply from 10.152.249.166: bytes=32 time=37ms TTL=64
+Reply from 10.152.249.166: bytes=32 time=2ms TTL=64
+Reply from 10.152.249.166: bytes=32 time=2ms TTL=64
+Reply from 10.152.249.166: bytes=32 time=9ms TTL=64
+Reply from 10.152.249.166: bytes=32 time=2ms TTL=64
+Reply from 10.152.249.166: bytes=32 time=2ms TTL=64
+Reply from 10.152.249.166: bytes=32 time=2ms TTL=64
+Reply from 10.152.249.166: bytes=32 time=4ms TTL=64
+Reply from 10.152.249.166: bytes=32 time=3ms TTL=64
+Reply from 10.152.249.166: bytes=32 time=11ms TTL=64
+Reply from 10.152.249.166: bytes=32 time=2ms TTL=64
+Reply from 10.152.249.166: bytes=32 time=3ms TTL=64
+Reply from 10.152.249.166: bytes=32 time=4ms TTL=64
+Reply from 10.152.249.166: bytes=32 time=10ms TTL=64
+Reply from 10.152.249.166: bytes=32 time=5ms TTL=64
+Reply from 10.152.249.166: bytes=32 time=3ms TTL=64
+Reply from 10.152.249.166: bytes=32 time=6ms TTL=64
+
+Ping statistics for 10.152.249.166:
+    Packets: Sent = 30, Received = 30, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 1ms, Maximum = 53ms, Average = 7ms
+
+Tracing route to 10.152.249.166 over a maximum of 30 hops
+
+  1     7 ms     7 ms     9 ms  10.152.249.166 
+
+Trace complete.
+
+

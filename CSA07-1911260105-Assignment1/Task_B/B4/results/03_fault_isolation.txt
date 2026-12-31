@@ -1,0 +1,53 @@
+=== CSA0710 B4.2 WSL2 Real Kernel Validation: Fault Isolation ===
+2026-12-31T02:11:08+00:00
+
+--- Fault A: Disconnect LAB-PC1 cable (ip -n lab-sw link set l-pc1 down) ---
+>>> [FLT-1a] ip netns exec lab-pc1 ping -c 3 -W 1 192.168.99.10 (LAB-PC1 cable down (expect fail))
+PING 192.168.99.10 (192.168.99.10) 56(84) bytes of data.
+
+--- 192.168.99.10 ping statistics ---
+3 packets transmitted, 0 received, 100% packet loss, time 2052ms
+
+>>> [FLT-1b] ip netns exec lab-pc2 ping -c 3 -W 1 192.168.99.10 (LAB-PC2 unaffected (expect pass))
+PING 192.168.99.10 (192.168.99.10) 56(84) bytes of data.
+64 bytes from 192.168.99.10: icmp_seq=1 ttl=63 time=1.18 ms
+64 bytes from 192.168.99.10: icmp_seq=2 ttl=63 time=0.277 ms
+64 bytes from 192.168.99.10: icmp_seq=3 ttl=63 time=0.318 ms
+
+--- 192.168.99.10 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2021ms
+rtt min/avg/max/mdev = 0.277/0.590/1.177/0.414 ms
+
+>>> [FLT-1c] ip netns exec hos-pc ping -c 3 -W 1 192.168.99.10 (HOS-PC unaffected (expect pass))
+PING 192.168.99.10 (192.168.99.10) 56(84) bytes of data.
+64 bytes from 192.168.99.10: icmp_seq=1 ttl=63 time=0.360 ms
+64 bytes from 192.168.99.10: icmp_seq=2 ttl=63 time=0.195 ms
+64 bytes from 192.168.99.10: icmp_seq=3 ttl=63 time=0.229 ms
+
+--- 192.168.99.10 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2030ms
+rtt min/avg/max/mdev = 0.195/0.261/0.360/0.071 ms
+
+--- Fault B: Power off LAB-SW (ip -n lab-sw link set br-lab down) ---
+>>> [FLT-2a] ip netns exec lab-pc1 ping -c 3 -W 1 192.168.99.10 (LAB-SW down - LAB-PC1 (expect fail))
+PING 192.168.99.10 (192.168.99.10) 56(84) bytes of data.
+
+--- 192.168.99.10 ping statistics ---
+3 packets transmitted, 0 received, 100% packet loss, time 2038ms
+
+>>> [FLT-2b] ip netns exec lab-pc2 ping -c 3 -W 1 192.168.99.10 (LAB-SW down - LAB-PC2 (expect fail))
+PING 192.168.99.10 (192.168.99.10) 56(84) bytes of data.
+
+--- 192.168.99.10 ping statistics ---
+3 packets transmitted, 0 received, 100% packet loss, time 2048ms
+
+>>> [FLT-2c] ip netns exec hos-pc ping -c 3 -W 1 192.168.99.10 (LAB-SW down - HOS-PC (expect pass))
+PING 192.168.99.10 (192.168.99.10) 56(84) bytes of data.
+64 bytes from 192.168.99.10: icmp_seq=1 ttl=63 time=0.139 ms
+64 bytes from 192.168.99.10: icmp_seq=2 ttl=63 time=0.214 ms
+64 bytes from 192.168.99.10: icmp_seq=3 ttl=63 time=0.186 ms
+
+--- 192.168.99.10 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2056ms
+rtt min/avg/max/mdev = 0.139/0.179/0.214/0.030 ms
+
