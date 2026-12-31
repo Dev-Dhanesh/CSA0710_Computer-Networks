@@ -4,7 +4,7 @@
 - **Register Number:** 1911260105
 - **Course:** CSA0710 – Computer Networks (Assignment 1, CO1)
 - **Date:** 31 December 2026
-- **GitHub Repository:** Not performed (Git steps skipped)
+- **GitHub Repository:** https://github.com/Dev-Dhanesh/CSA0710_Computer-Networks
 
 ## Environment (real measured versions)
 
